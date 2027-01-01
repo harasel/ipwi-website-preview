@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'ipwi-static-v5.zip'
+      - 'ipwi-static-v*.zip'
 permissions:
   contents: write
 jobs:
@@ -14,9 +14,11 @@ jobs:
       - name: Extract zip to root
         run: |
           set -e
-          if [ ! -f ipwi-static-v5.zip ]; then echo "No zip found"; exit 0; fi
+          ZIP=$(ls ipwi-static-v*.zip 2>/dev/null | sort -V | tail -n 1)
+          if [ -z "$ZIP" ]; then echo "No zip found"; exit 0; fi
+          echo "Extracting $ZIP"
           rm -rf /tmp/site && mkdir -p /tmp/site
-          unzip -q ipwi-static-v5.zip -d /tmp/site
+          unzip -q "$ZIP" -d /tmp/site
           if [ ! -f /tmp/site/index.html ]; then
             count=$(find /tmp/site -mindepth 1 -maxdepth 1 | wc -l)
             inner=$(find /tmp/site -mindepth 1 -maxdepth 1 | head -n 1)
@@ -27,12 +29,12 @@ jobs:
           fi
           cp -a /tmp/site/. .
           touch .nojekyll
-          rm -f ipwi-static-v5.zip
+          rm -f ipwi-static-v*.zip
           ls -la
       - name: Commit extracted files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "Extract IPWI static v5 to root"
+          git diff --cached --quiet || git commit -m "Extract IPWI static update to root"
           git push
