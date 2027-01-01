@@ -1,2 +1,3 @@
-# ipwi-website-preview
-IPWI static website preview v2
+# IPWI static website
+
+Open index.html or publish this folder with GitHub Pages.
