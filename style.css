@@ -94,3 +94,9 @@ nav a{font-size:12.5px}
 .stan-card:hover{transform:translateY(-8px);border-color:#c9a24b;box-shadow:0 24px 45px rgba(80,60,20,.2)}
 .stan-card .team-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;border:3px solid #c9a24b;border-radius:12px;display:block}
 @media(max-width:900px){.stan-team{grid-template-columns:1fr;max-width:460px}}
+
+/* v12 team format + service images */
+.team-name{margin:18px 0 6px;font-size:21px;line-height:1.35;color:#173f35}
+.team-desc{margin:0 0 18px;color:#6b5a43;line-height:1.55}
+.service-img{width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:4px;border:1px solid #d9c08a;margin-bottom:18px;transition:transform .35s ease,box-shadow .35s ease}
+.card:hover .service-img{transform:scale(1.025);box-shadow:0 14px 30px rgba(90,70,30,.18)}

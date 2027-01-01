@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf7"/><stop offset="1" stop-color="#f6e3e0"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<rect x="22" y="22" width="756" height="456" fill="none" stroke="#c99a5b" stroke-width="5"/>
+<rect x="36" y="36" width="728" height="428" fill="none" stroke="#c99a5b" stroke-width="1.5" opacity=".7"/>
+<g fill="#d9a7a0" opacity=".85"><circle cx="58" cy="58" r="18"/><circle cx="86" cy="46" r="13"/><circle cx="46" cy="88" r="12"/><circle cx="742" cy="58" r="18"/><circle cx="714" cy="46" r="13"/><circle cx="754" cy="88" r="12"/><circle cx="58" cy="442" r="18"/><circle cx="86" cy="454" r="13"/><circle cx="742" cy="442" r="18"/><circle cx="714" cy="454" r="13"/></g>
+<g fill="#8fae94" opacity=".8"><ellipse cx="92" cy="76" rx="24" ry="10" transform="rotate(35 92 76)"/><ellipse cx="708" cy="76" rx="24" ry="10" transform="rotate(-35 708 76)"/><ellipse cx="92" cy="424" rx="24" ry="10" transform="rotate(-35 92 424)"/><ellipse cx="708" cy="424" rx="24" ry="10" transform="rotate(35 708 424)"/></g>
+<text x="400" y="92" text-anchor="middle" font-size="42" fill="#c99a5b">❀</text>
+<circle cx="400" cy="205" r="78" fill="#ffffff" opacity=".72" stroke="#c99a5b" stroke-width="2"/>
+<text x="400" y="232" text-anchor="middle" font-size="76" fill="#5a3a3a">♡</text>
+<text x="400" y="345" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#5a3a3a"><tspan x="400" dy="0">Couples &amp; Interpersonal</tspan><tspan x="400" dy="34">Wellness Coaching</tspan></text>
+<text x="400" y="452" text-anchor="middle" font-family="Arial" font-size="15" letter-spacing="4" fill="#c99a5b">IPWI WELLNESS</text>
+</svg>
