@@ -62,3 +62,14 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
 .founder-welcome h2{margin:0 0 14px}
 .founder-welcome p{margin:0 0 24px}
 .founder-welcome .btn{display:inline-block}
+
+/* v6 full header logo and 1280 container */
+header{padding:10px max(20px,calc((100% - 1280px)/2 + 20px));gap:18px}
+main{max-width:1280px}
+footer{padding-left:max(20px,calc((100% - 1280px)/2 + 20px));padding-right:max(20px,calc((100% - 1280px)/2 + 20px))}
+.brand{flex:0 0 auto}
+.brand-logo-full{height:112px;width:auto;max-width:150px;object-fit:contain}
+nav{gap:14px}
+nav a{font-size:13px;white-space:nowrap}
+@media(max-width:1100px){.brand-logo-full{height:92px}nav{gap:10px}nav a{font-size:12px}}
+@media(max-width:900px){header{padding-top:8px;padding-bottom:8px}.brand-logo-full{height:82px;max-width:120px}}
