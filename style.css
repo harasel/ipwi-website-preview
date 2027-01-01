@@ -98,5 +98,9 @@ nav a{font-size:12.5px}
 /* v12 team format + service images */
 .team-name{margin:18px 0 6px;font-size:21px;line-height:1.35;color:#173f35}
 .team-desc{margin:0 0 18px;color:#6b5a43;line-height:1.55}
-.service-img{width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:4px;border:1px solid #d9c08a;margin-bottom:18px;transition:transform .35s ease,box-shadow .35s ease}
-.card:hover .service-img{transform:scale(1.025);box-shadow:0 14px 30px rgba(90,70,30,.18)}
+.service-img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-radius:4px;border:1px solid #d9c08a;margin-bottom:18px;transition:box-shadow .35s ease,filter .35s ease}
+.card:hover .service-img,.service-img:hover{transform:none;box-shadow:0 14px 30px rgba(90,70,30,.18);filter:saturate(1.05)}
+/* v13 services image overflow fix */
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.grid .card{min-width:0;overflow:hidden}
+.grid .card img{max-width:100%}
