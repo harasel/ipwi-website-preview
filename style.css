@@ -104,3 +104,12 @@ nav a{font-size:12.5px}
 .grid{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
 .grid .card{min-width:0;overflow:hidden}
 .grid .card img{max-width:100%}
+
+/* v15 hero reference exact center text */
+.hero-reference{max-width:980px;margin:0 auto;text-align:center}
+.hero-institute{margin:0 auto 28px;max-width:900px;color:#b08d3e;font-family:Inter,sans-serif;font-size:clamp(20px,3vw,34px);font-weight:500;line-height:1.45;letter-spacing:.01em;text-transform:uppercase}
+.hero-reference h1{max-width:920px;margin:0 auto 34px;color:#24352e;font-size:clamp(38px,5.6vw,64px);line-height:1.18}
+.hero-where{max-width:760px;margin:0 auto 34px;color:#24352e;font-size:clamp(24px,3.4vw,38px);line-height:1.45}
+.hero-discover{max-width:940px;margin:0 auto 38px;color:#24352e;font-size:clamp(21px,3vw,34px);line-height:1.55}
+.hero-heal{max-width:860px;margin:0 auto;color:#b08d3e;font-size:clamp(23px,3.2vw,36px);line-height:1.5}
+@media(max-width:600px){.hero{padding-top:48px}.hero-institute{font-size:19px}.hero-reference h1{font-size:38px}.hero-where{font-size:24px}.hero-discover{font-size:21px}.hero-heal{font-size:23px}}
