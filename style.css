@@ -114,13 +114,12 @@ nav a{font-size:12.5px}
 .hero-heal{max-width:860px;margin:0 auto;color:#b08d3e;font-size:clamp(23px,3.2vw,36px);line-height:1.5}
 @media(max-width:600px){.hero{padding-top:48px}.hero-institute{font-size:19px}.hero-reference h1{font-size:38px}.hero-where{font-size:24px}.hero-discover{font-size:21px}.hero-heal{font-size:23px}}
 
-/* v16 hero narrower centered content like screenshot */
-.hero-reference{max-width:900px;margin-left:auto;margin-right:auto;text-align:center}
-.hero-reference .hero-institute{max-width:780px;margin-left:auto;margin-right:auto}
-.hero-reference h1{max-width:820px;margin-left:auto;margin-right:auto}
-.hero-reference h1 span{display:block}
-.hero-reference .hero-where{max-width:640px;margin-left:auto;margin-right:auto}
-.hero-reference .hero-discover{max-width:820px;margin-left:auto;margin-right:auto}
-.hero-reference .hero-heal{max-width:760px;margin-left:auto;margin-right:auto}
-.hero-reference .heroimg{display:block;max-width:100%;margin-left:auto;margin-right:auto}
-@media(max-width:600px){.hero-reference h1 span{display:block}.hero-reference .hero-institute br,.hero-reference .hero-where br,.hero-reference .hero-heal br{display:none}}
+/* v17 hero wide like first screenshot */
+.hero-reference{max-width:1120px;margin:0 auto;text-align:center}
+.hero-reference .hero-institute{max-width:1120px;margin-left:auto;margin-right:auto}
+.hero-reference h1{max-width:1080px;margin-left:auto;margin-right:auto}
+.hero-reference h1 span{display:inline}
+.hero-reference .hero-where{max-width:1000px;margin-left:auto;margin-right:auto}
+.hero-reference .hero-discover{max-width:1060px;margin-left:auto;margin-right:auto}
+.hero-reference .hero-heal{max-width:920px;margin-left:auto;margin-right:auto}
+.service-img{aspect-ratio:1/1;object-fit:cover}
