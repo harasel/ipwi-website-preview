@@ -98,7 +98,7 @@ nav a{font-size:12.5px}
 /* v12 team format + service images */
 .team-name{margin:18px 0 6px;font-size:21px;line-height:1.35;color:#173f35}
 .team-desc{margin:0 0 18px;color:#6b5a43;line-height:1.55}
-.service-img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-radius:4px;border:1px solid #d9c08a;margin-bottom:18px;transition:box-shadow .35s ease,filter .35s ease}
+.service-img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:#fffdf7;border-radius:4px;border:1px solid #d9c08a;margin-bottom:18px;transition:box-shadow .35s ease,filter .35s ease}
 .card:hover .service-img,.service-img:hover{transform:none;box-shadow:0 14px 30px rgba(90,70,30,.18);filter:saturate(1.05)}
 /* v13 services image overflow fix */
 .grid{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
@@ -122,4 +122,4 @@ nav a{font-size:12.5px}
 .hero-reference .hero-where{max-width:1000px;margin-left:auto;margin-right:auto}
 .hero-reference .hero-discover{max-width:1060px;margin-left:auto;margin-right:auto}
 .hero-reference .hero-heal{max-width:920px;margin-left:auto;margin-right:auto}
-.service-img{aspect-ratio:1/1;object-fit:cover}
+.service-img{aspect-ratio:1/1;object-fit:contain;background:#fffdf7}
