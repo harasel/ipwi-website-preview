@@ -128,3 +128,6 @@ nav a{font-size:12.5px}
 .hero{max-width:1200px;margin-left:auto;margin-right:auto;padding-left:0;padding-right:0}
 .hero-reference{max-width:1200px;margin-left:auto;margin-right:auto}
 .hero-reference .hero-institute,.hero-reference h1,.hero-reference .hero-where,.hero-reference .hero-discover,.hero-reference .hero-heal{max-width:1200px;margin-left:auto;margin-right:auto}
+
+/* v20 service images top photo only, green title band removed */
+.service-img{aspect-ratio:360/172;object-fit:cover;object-position:center;background:#fffdf7}
