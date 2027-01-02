@@ -123,3 +123,8 @@ nav a{font-size:12.5px}
 .hero-reference .hero-discover{max-width:1060px;margin-left:auto;margin-right:auto}
 .hero-reference .hero-heal{max-width:920px;margin-left:auto;margin-right:auto}
 .service-img{aspect-ratio:1/1;object-fit:contain;background:#fffdf7}
+
+/* v19 hero content width 1200 centered */
+.hero{max-width:1200px;margin-left:auto;margin-right:auto;padding-left:0;padding-right:0}
+.hero-reference{max-width:1200px;margin-left:auto;margin-right:auto}
+.hero-reference .hero-institute,.hero-reference h1,.hero-reference .hero-where,.hero-reference .hero-discover,.hero-reference .hero-heal{max-width:1200px;margin-left:auto;margin-right:auto}
